@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    "strict": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "moduleResolution": "node",
+    "outDir": "dist",
+    "types": ["@playwright/test", "node"]  // ✅ Add "node" here
+  },
+  "include": [
+    "tests",
+    "pages",
+    "test_data",
+    "declarations.d.ts"
+  ]
+}

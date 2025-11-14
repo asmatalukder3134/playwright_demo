@@ -1,0 +1,22 @@
+{
+  "name": "playwright_demo",
+  "version": "1.0.0",
+  "description": "Playwright test project",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:macys": "npx playwright test tests/macys.spec.ts",
+    "report": "npx playwright show-report",
+    "install:playwright": "npx playwright install",
+    "show-report": "playwright show-report --port=9330"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.55.1",
+    "@types/node": "^24.7.2",
+    "typescript": "^5.2.2"
+  }
+}
